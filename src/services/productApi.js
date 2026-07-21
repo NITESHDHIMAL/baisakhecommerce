@@ -5,10 +5,12 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react'
 export const productApi = createApi({
   reducerPath: 'productApi',
   baseQuery: fetchBaseQuery({ baseUrl: 'https://dummyjson.com/' }),
+  // baseQuery: fetchBaseQuery({ baseUrl: 'https://mangodb-5.onrender.com/' }),
   endpoints: (builder) => ({
     // get all data 
     getProduct: builder.query({
-      query: () => `products`,
+      // query: () => `products`,
+      query: () => `product`,
     }),
 
     // get single data 
